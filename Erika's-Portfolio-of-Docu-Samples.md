@@ -9,3 +9,4 @@ Here is my documentation.
 |col1|col2|col3|
 ---|---|---
 
+![L-R: T. Trinder-Smith, S.Sauls, E.Mias](https://github.com/erikamias/user-assistance-erika/blob/main/herbarium_api_erika-terry-sandy_2007.jpeg)
