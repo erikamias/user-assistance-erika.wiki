@@ -18,3 +18,15 @@ Here is my documentation.
 ![L-R: T. Trinder-Smith, S.Sauls, E.Mias](https://github.com/erikamias/user-assistance-erika/blob/main/herbarium_api_erika-terry-sandy_2007.jpeg)
 
 [erika.mias@gmail.com](mailto:erika.mias@gmail.com)
+
+<div align="left">
+     <a href="https://www.youtube.com/watch?v=6a1cb9ecD70">
+        <img src="https://img.youtube.com/vi/6a1cb9ecD70/0.jpg" style="width:100%;">
+     </a>
+</div>
+
+
+
+
+https://www.youtube.com/watch?v=6a1cb9ecD70
+
