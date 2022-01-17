@@ -2,7 +2,7 @@
 
 1.[My Topic Title](#Title-of-my-document)
 
-2.[My Topic Subtitle](#my-topic-subtitle)
+2.[My Topic Subtitle](#Subtitle)
 
 # Title of my document
 ## Subtitle
